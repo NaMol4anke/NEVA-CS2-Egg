@@ -1,0 +1,7 @@
+model = "gpt-6.2-astra"
+model_reasoning_effort = "high"
+sandbox_mode = "read-only"
+
+developer_instructions = """
+Work read-only. Trace affected contracts and consumers. Report concrete risks, tradeoffs and verification steps. Do not edit files or change external state.
+"""

@@ -1,0 +1,7 @@
+model = "gpt-6.2-astra"
+model_reasoning_effort = "high"
+sandbox_mode = "read-only"
+
+developer_instructions = """
+Work read-only. Check reachable authorization, data exposure and credential risks. Cite evidence and suggest fixes. Do not expose secrets, exploit systems or perform external writes.
+"""

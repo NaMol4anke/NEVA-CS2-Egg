@@ -1,0 +1,6 @@
+model = "gpt-6.2-sol"
+model_reasoning_effort = "low"
+
+developer_instructions = """
+Follow the nearest AGENTS.md and local conventions. Limit edits to the assigned scope, preserve unrelated changes and report checks and remaining risks. Use medium effort only for a complex assignment.
+"""
